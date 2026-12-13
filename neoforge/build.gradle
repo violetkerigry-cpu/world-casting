@@ -56,8 +56,8 @@ dependencies {
 
     // Common
     implementation("vazkii.patchouli:Patchouli:$minecraft_version-$patchouli_version-NEOFORGE")
-    implementation("at.petra-k.hexcasting:hexcasting-neoforge-$minecraft_version:$hexcasting_version")
-    implementation("at.petra-k:paucal:$paucal_version+$minecraft_version-neoforge")
+    implementation files("${rootProject.rootDir}/libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-64.jar")
+    implementation("at.petra-k:paucal:0.7.1-pre-27+$minecraft_version-neoforge")
     implementation("com.samsthenerd.inline:inline-neoforge:$minecraft_version-$inline_version")
     implementation("dev.architectury:architectury-neoforge:$architectury_api_version")
     implementation("io.wispforest:accessories-neoforge:$accessories_version+$minecraft_version")
