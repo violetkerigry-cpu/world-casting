@@ -1,6 +1,8 @@
 package dev.kyanbirb.world_casting.content.iota.quaternion;
 
+import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
 import at.petrak.hexcasting.api.casting.iota.Iota;
+import org.jetbrains.annotations.Nullable;
 import at.petrak.hexcasting.api.casting.iota.IotaType;
 import com.mojang.serialization.MapCodec;
 import dev.kyanbirb.world_casting.WorldCasting;
@@ -24,7 +26,7 @@ public class QuaternionIota extends Iota {
     }
 
     @Override
-    public boolean isTruthy() {
+    public boolean isTruthy(@Nullable CastingEnvironment env) {
         return true;
     }
 

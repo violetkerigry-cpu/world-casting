@@ -4,6 +4,7 @@ import at.petrak.hexcasting.api.casting.RenderedSpell
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment
 import at.petrak.hexcasting.api.casting.eval.vm.CastingImage
 import at.petrak.hexcasting.api.casting.iota.Iota
+import at.petrak.hexcasting.api.utils.TreeList
 
 interface RenderedSpellThatReturnsSomething : RenderedSpell {
     override fun cast(
@@ -13,12 +14,11 @@ interface RenderedSpellThatReturnsSomething : RenderedSpell {
         super.cast(env, image)
 
         return image.copy(
-            stack = image.stack + getReturnValue(env, image),
+            stack = TreeList.from(image.stack + getReturnValue(env, image)),
             parenCount = image.parenCount,
             parenthesized = image.parenthesized,
             escapeNext = image.escapeNext,
-            opsConsumed = image.opsConsumed,
-            userData = image.userData
+            opsConsumed = image.opsConsumed
         )
     }
 

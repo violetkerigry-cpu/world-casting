@@ -1,6 +1,8 @@
 package dev.kyanbirb.world_casting.content.iota.fragment;
 
+import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
 import at.petrak.hexcasting.api.casting.iota.Iota;
+import org.jetbrains.annotations.Nullable;
 import at.petrak.hexcasting.api.casting.iota.IotaType;
 import at.petrak.hexcasting.api.casting.iota.Vec3Iota;
 import com.mojang.serialization.MapCodec;
@@ -36,7 +38,7 @@ public class FragmentIota extends Iota {
     }
 
     @Override
-    public boolean isTruthy() {
+    public boolean isTruthy(@Nullable CastingEnvironment env) {
         return true;
     }
 
